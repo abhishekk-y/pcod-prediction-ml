@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# TensorFlow
+logs/
+*.pb
+*.ckpt
+
+# Large files
+*.h5
+*.model
+*.pkl
+
+# Dataset folders (excluded - too large for GitHub)
+merged_dataset/
+archive (1)/
+DATASET2/
+
+# Results and models (can be regenerated, no need to push)
+results/
+models/
+training.log
+
+# Cache
+*.cache
+.DS_Store
+
+# Logs
+*.log
+training_output.log
+training.log
+
+# OS
+Thumbs.db
+.DS_Store
