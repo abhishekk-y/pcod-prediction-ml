@@ -43,8 +43,7 @@ logs/
 *.model
 *.pkl
 
-# Dataset folders (excluded - too large for GitHub)
-merged_dataset/
+# Original dataset folders (excluded - not needed)
 archive (1)/
 DATASET2/
 
